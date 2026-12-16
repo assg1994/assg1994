@@ -11,6 +11,13 @@
 </p>
 
 <p align="center">
+  <a href="https://www.youtube.com/@beta3_el_ai"><img src="https://img.shields.io/badge/YouTube-%40beta3__el__ai-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube @beta3_el_ai"></a>
+  <a href="https://www.facebook.com/profile.php?id=61597351565848"><img src="https://img.shields.io/badge/Facebook-beta3__el__ai-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://www.instagram.com/beta3_el_ai"><img src="https://img.shields.io/badge/Instagram-%40beta3__el__ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @beta3_el_ai"></a>
+  <a href="https://www.tiktok.com/@beta3.el.ai"><img src="https://img.shields.io/badge/TikTok-%40beta3.el.ai-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @beta3.el.ai"></a>
+</p>
+
+<p align="center">
   <b>English</b> · <a href="#arabic"><span dir="rtl" lang="ar">عربي</span></a>
 </p>
 
@@ -20,7 +27,7 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 - 🔭 **Now:** local-first AI stacks, Arabic voice assistants, and agent workflows that run free on modest hardware
 - 🎯 **Focus:** turning messy operational data into decisions, and repetitive work into automations
-- 🎙️ **Creator of <span dir="rtl">«بتاع الـ AI»</span>** — free AI & data teaching in Arabic: YouTube / Facebook / Instagram `@beta3_el_ai`, TikTok `@beta3.el.ai` — <span dir="rtl">«AI تحت خط الفقر»</span>
+- 🎙️ **Creator of <span dir="rtl">«بتاع الـ AI»</span>** — free AI & data teaching in Arabic: [YouTube](https://www.youtube.com/@beta3_el_ai) / [Facebook](https://www.facebook.com/profile.php?id=61597351565848) / [Instagram](https://www.instagram.com/beta3_el_ai) `@beta3_el_ai`, [TikTok](https://www.tiktok.com/@beta3.el.ai) `@beta3.el.ai` — <span dir="rtl">«AI تحت خط الفقر»</span>
 - 💬 **Ask me about:** SQL, Power BI / DAX, Python automation, LLM APIs, Arabic TTS/NLP
 
 ## 🛠️ Tech stack
@@ -99,5 +106,5 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 <p align="center">
   <b>Ahmed El-Baroodi</b> · Data &amp; AI Automation Analyst · Cairo, Egypt<br>
-  <a href="https://assg1994.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/assg1994">LinkedIn</a> · <a href="mailto:ahsamy1994@gmail.com">ahsamy1994@gmail.com</a>
+  <a href="https://assg1994.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/assg1994">LinkedIn</a> · <a href="https://www.youtube.com/@beta3_el_ai">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61597351565848">Facebook</a> · <a href="https://www.instagram.com/beta3_el_ai">Instagram</a> · <a href="https://www.tiktok.com/@beta3.el.ai">TikTok</a> · <a href="mailto:ahsamy1994@gmail.com">ahsamy1994@gmail.com</a>
 </p>
