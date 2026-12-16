@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="#-بالعامية-المصرية">بالعامية المصرية</a>
+  <b>English</b> · <a href="#arabic"><span dir="rtl" lang="ar">بالعامية المصرية</span></a>
 </p>
 
 ## 👋 About me
@@ -20,7 +20,7 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 - 🔭 **Now:** local-first AI stacks, Arabic voice assistants, and agent workflows that run free on modest hardware
 - 🎯 **Focus:** turning messy operational data into decisions, and repetitive work into automations
-- 🎙️ **Creator of «بتاع الـ AI»** — free AI & data teaching in Egyptian Arabic: YouTube / Facebook / Instagram `@beta3_el_ai`, TikTok `@beta3.el.ai` — «AI تحت خط الفقر»
+- 🎙️ **Creator of <span dir="rtl">«بتاع الـ AI»</span>** — free AI & data teaching in Egyptian Arabic: YouTube / Facebook / Instagram `@beta3_el_ai`, TikTok `@beta3.el.ai` — <span dir="rtl">«AI تحت خط الفقر»</span>
 - 💬 **Ask me about:** SQL, Power BI / DAX, Python automation, LLM APIs, Arabic TTS/NLP
 
 ## 🛠️ Tech stack
@@ -64,34 +64,36 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 ---
 
-## 🇪🇬 بالعامية المصرية
+<a id="arabic"></a>
 
-ببني خطوط بيانات وداشبورد وأتمتة ذكاء اصطناعي بتوفر ساعات شغل حقيقية، وبعلّم اللي بتعلمه ببلاش بالعامية المصرية.
+## 🇪🇬 <span dir="rtl">بالعامية المصرية</span>
 
-- 🔭 **دلوقتي:** أنظمة ذكاء محلية، مساعد صوتي بالعامية، وشغل وكلاء بيشتغل ببلاش على أجهزة بسيطة
-- 🎯 **تركيزي:** أحوّل الداتا الملخبطة لقرارات، والشغل المتكرر لأتمتة
-- 🎙️ **صانع قناة «بتاع الـ AI»** — تعليم AI وداتا ببلاش بالعامية: يوتيوب وفيسبوك وإنستجرام `@beta3_el_ai` وتيك توك `@beta3.el.ai` — «AI تحت خط الفقر»
-- 💬 **اسألني عن:** SQL وPower BI / DAX وأتمتة Python وLLM APIs وصوت ونصوص بالعربي
+<span dir="rtl">ببني خطوط بيانات وداشبورد وأتمتة ذكاء اصطناعي بتوفر ساعات شغل حقيقية، وبعلّم اللي بتعلمه ببلاش بالعامية المصرية.</span>
 
-## 🚀 مشاريع مميزة
+- 🔭 <span dir="rtl"><b>دلوقتي:</b> أنظمة ذكاء محلية، مساعد صوتي بالعامية، وشغل وكلاء بيشتغل ببلاش على أجهزة بسيطة</span>
+- 🎯 <span dir="rtl"><b>تركيزي:</b> أحوّل الداتا الملخبطة لقرارات، والشغل المتكرر لأتمتة</span>
+- 🎙️ <span dir="rtl"><b>صانع قناة <span dir="rtl">«بتاع الـ AI»</span></b> — تعليم AI وداتا ببلاش بالعامية: يوتيوب وفيسبوك وإنستجرام <code>@beta3_el_ai</code> وتيك توك <code>@beta3.el.ai</code> — <span dir="rtl">«AI تحت خط الفقر»</span></span>
+- 💬 <span dir="rtl"><b>اسألني عن:</b> SQL وPower BI / DAX وأتمتة Python وLLM APIs وصوت ونصوص بالعربي</span>
 
-| المشروع | بيعمل إيه | التقنيات | الحالة |
+## 🚀 <span dir="rtl">مشاريع مميزة</span>
+
+| <span dir="rtl">المشروع</span> | <span dir="rtl">بيعمل إيه</span> | <span dir="rtl">التقنيات</span> | <span dir="rtl">الحالة</span> |
 |---|---|---|---|
-| 🎙️ **المساعد الصوتي المصري** | تتحكم في الكمبيوتر بصوتك بالعامية المصرية — محلي وخاص، وبيأكد قبل أي خطوة خطيرة | Python · faster-whisper · Playwright · MCP | 🔒 خاص، قيد التطوير |
-| 📞 **تحسين دايلر Vicidial** | إعادة بناء منطق الدايلر والتقارير لعملية مبيعات — **زيادة مبيعات 42%** | Vicidial · SQL · Python | ✅ اتسلّم (فريلانس) |
-| 📊 **داشبورد تشغيل حي** | رؤية تشغيل لحظية لفرق الكول سنتر بدل التقارير اليدوية اليومية | Power BI · DAX · SQL | ✅ اتسلّم (فريلانس) |
-| 🎯 **محرك ليدز B2B** | جمع وتنقية ليدز طلّع **حوالي 150 ليد مؤهل لـ4 عملاء BPO** | Python · scraping · تنقية بيانات | ✅ اتسلّم (فريلانس) |
-| 🤖 **ذكاء جودة المكالمات** | تقييم جودة ومبيعات بالذكاء على **400 ألف مكالمة** | LLM APIs · Python · تحليلات | ✅ اتسلّم (فريلانس) |
-| 🎬 **beta3-resize / beta3-remake** | أدواتي للمحتوى: تصميم واحد يتعاد بناؤه لكل مقاسات السوشيال، ومشاريع بوست وفيديو قابلة للتعديل | Python · HTML · FFmpeg | 🔒 خاص، شغال يوميًا |
-| 🏠 **نظام بيتي محلي** | Nextcloud وImmich وVaultwarden وOpen WebUI على جهازي — من غير إيجار سحابة | Docker · Tailscale · Ollama | ✅ شغال |
-| 📓 [أدوات علم البيانات — IBM](https://github.com/assg1994/Tools_for_Data_Science-IBM) | نوت بوكس كورس أدوات علم البيانات من IBM | Jupyter · Python | 🌐 عام |
+| <span dir="rtl">🎙️ <b>المساعد الصوتي المصري</b></span> | <span dir="rtl">تتحكم في الكمبيوتر بصوتك بالعامية المصرية — محلي وخاص، وبيأكد قبل أي خطوة خطيرة</span> |  Python · faster-whisper · Playwright · MCP  | <span dir="rtl">🔒 خاص، قيد التطوير</span> |
+| <span dir="rtl">📞 <b>تحسين دايلر Vicidial</b></span> | <span dir="rtl">إعادة بناء منطق الدايلر والتقارير لعملية مبيعات — <b>زيادة مبيعات 42%</b></span> |  Vicidial · SQL · Python  | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
+| <span dir="rtl">📊 <b>داشبورد تشغيل حي</b></span> | <span dir="rtl">رؤية تشغيل لحظية لفرق الكول سنتر بدل التقارير اليدوية اليومية</span> |  Power BI · DAX · SQL  | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
+| <span dir="rtl">🎯 <b>محرك ليدز B2B</b></span> | <span dir="rtl">جمع وتنقية ليدز طلّع <b>حوالي 150 ليد مؤهل لـ4 عملاء BPO</b></span> | <span dir="rtl">Python · scraping · تنقية بيانات</span> | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
+| <span dir="rtl">🤖 <b>ذكاء جودة المكالمات</b></span> | <span dir="rtl">تقييم جودة ومبيعات بالذكاء على <b>400 ألف مكالمة</b></span> | <span dir="rtl">LLM APIs · Python · تحليلات</span> | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
+|  🎬 <b>beta3-resize / beta3-remake</b>  | <span dir="rtl">أدواتي للمحتوى: تصميم واحد يتعاد بناؤه لكل مقاسات السوشيال، ومشاريع بوست وفيديو قابلة للتعديل</span> |  Python · HTML · FFmpeg  | <span dir="rtl">🔒 خاص، شغال يوميًا</span> |
+| <span dir="rtl">🏠 <b>نظام بيتي محلي</b></span> | <span dir="rtl">Nextcloud وImmich وVaultwarden وOpen WebUI على جهازي — من غير إيجار سحابة</span> |  Docker · Tailscale · Ollama  | <span dir="rtl">✅ شغال</span> |
+| <span dir="rtl">📓 <a href="https://github.com/assg1994/Tools_for_Data_Science-IBM">أدوات علم البيانات — IBM</a></span> | <span dir="rtl">نوت بوكس كورس أدوات علم البيانات من IBM</span> |  Jupyter · Python  | <span dir="rtl">🌐 عام</span> |
 
-## 📈 بالأرقام
+## 📈 <span dir="rtl">بالأرقام</span>
 
-- زيادة مبيعات **42%** من تحسين الدايلر
-- تقييم **400 ألف** مكالمة بالذكاء الاصطناعي
-- **150+** ليد مؤهل لـ4 عملاء
-- تعليم مجاني على طول في «بتاع الـ AI»
+- <span dir="rtl">زيادة مبيعات <b>42%</b> من تحسين الدايلر</span>
+- <span dir="rtl">تقييم <b>400 ألف</b> مكالمة بالذكاء الاصطناعي</span>
+- <span dir="rtl"><b>150+</b> ليد مؤهل لـ4 عملاء</span>
+- <span dir="rtl">تعليم مجاني على طول في <span dir="rtl">«بتاع الـ AI»</span></span>
 
 ---
 
