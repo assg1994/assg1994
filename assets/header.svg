@@ -8,7 +8,7 @@
 <text x="70" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="800" fill="#F5F0E6">Ahmed El-Baroodi</text>
 <rect x="72" y="190" width="92" height="7" rx="3" fill="#F5C451"/>
 <text x="72" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#2DD4BF">Data &amp; AI Automation Analyst</text>
-<text x="72" y="300" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="30" fill="#F5F0E6">داتا وأتمتة ذكاء اصطناعي بالعامية المصرية</text>
+<text x="72" y="300" font-family="Segoe UI, Tahoma, Arial, sans-serif" font-size="30" fill="#F5F0E6">داتا وأتمتة ذكاء اصطناعي بالعربي</text>
 <g font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">
 <rect x="72" y="330" width="92" height="38" rx="19" fill="#16283F" stroke="#F5C451"/><text x="118" y="356" text-anchor="middle" fill="#F5F0E6">SQL</text>
 <rect x="178" y="330" width="118" height="38" rx="19" fill="#16283F" stroke="#2DD4BF"/><text x="237" y="356" text-anchor="middle" fill="#F5F0E6">Python</text>

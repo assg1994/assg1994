@@ -11,16 +11,16 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="#arabic"><span dir="rtl" lang="ar">بالعامية المصرية</span></a>
+  <b>English</b> · <a href="#arabic"><span dir="rtl" lang="ar">عربي</span></a>
 </p>
 
 ## 👋 About me
 
-I build data pipelines, dashboards, and AI automations that save real hours — then I teach what I learn, for free, in Egyptian Arabic.
+I build data pipelines, dashboards, and AI automations that save real hours — then I teach what I learn, for free, in Arabic.
 
 - 🔭 **Now:** local-first AI stacks, Arabic voice assistants, and agent workflows that run free on modest hardware
 - 🎯 **Focus:** turning messy operational data into decisions, and repetitive work into automations
-- 🎙️ **Creator of <span dir="rtl">«بتاع الـ AI»</span>** — free AI & data teaching in Egyptian Arabic: YouTube / Facebook / Instagram `@beta3_el_ai`, TikTok `@beta3.el.ai` — <span dir="rtl">«AI تحت خط الفقر»</span>
+- 🎙️ **Creator of <span dir="rtl">«بتاع الـ AI»</span>** — free AI & data teaching in Arabic: YouTube / Facebook / Instagram `@beta3_el_ai`, TikTok `@beta3.el.ai` — <span dir="rtl">«AI تحت خط الفقر»</span>
 - 💬 **Ask me about:** SQL, Power BI / DAX, Python automation, LLM APIs, Arabic TTS/NLP
 
 ## 🛠️ Tech stack
@@ -44,7 +44,7 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| 🎙️ **Egyptian Voice Assistant** | Control your computer by voice in Egyptian Arabic — local, private, confirm-before-action, with a safety model for risky actions | Python · faster-whisper · Playwright · MCP | 🔒 Private, in development |
+| 🎙️ **Arabic Voice Assistant** | Control your computer by voice in Arabic — local, private, confirm-before-action, with a safety model for risky actions | Python · faster-whisper · Playwright · MCP | 🔒 Private, in development |
 | 📞 **Vicidial Dialer Optimisation** | Rebuilt dialer logic and reporting for a sales operation — **42% sales rise** | Vicidial · SQL · Python | ✅ Delivered (freelance) |
 | 📊 **Live Operations Dashboard** | Real-time operations view for call-center teams, replacing manual daily reporting | Power BI · DAX · SQL | ✅ Delivered (freelance) |
 | 🎯 **B2B Lead Engine** | Scraping + qualification pipeline producing **~150 qualified leads for 4 BPO clients** | Python · scraping · data cleaning | ✅ Delivered (freelance) |
@@ -66,20 +66,20 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 <a id="arabic"></a>
 
-## 🇪🇬 <span dir="rtl">بالعامية المصرية</span>
+## <span dir="rtl">عربي</span>
 
-<span dir="rtl">ببني خطوط بيانات وداشبورد وأتمتة ذكاء اصطناعي بتوفر ساعات شغل حقيقية، وبعلّم اللي بتعلمه ببلاش بالعامية المصرية.</span>
+<span dir="rtl">ببني خطوط بيانات وداشبورد وأتمتة ذكاء اصطناعي بتوفر ساعات شغل حقيقية، وبعلّم اللي بتعلمه ببلاش بالعربي.</span>
 
-- 🔭 <span dir="rtl"><b>دلوقتي:</b> أنظمة ذكاء محلية، مساعد صوتي بالعامية، وشغل وكلاء بيشتغل ببلاش على أجهزة بسيطة</span>
+- 🔭 <span dir="rtl"><b>دلوقتي:</b> أنظمة ذكاء محلية، مساعد صوتي بالعربي، وشغل وكلاء بيشتغل ببلاش على أجهزة بسيطة</span>
 - 🎯 <span dir="rtl"><b>تركيزي:</b> أحوّل الداتا الملخبطة لقرارات، والشغل المتكرر لأتمتة</span>
-- 🎙️ <span dir="rtl"><b>صانع قناة <span dir="rtl">«بتاع الـ AI»</span></b> — تعليم AI وداتا ببلاش بالعامية: يوتيوب وفيسبوك وإنستجرام <code>@beta3_el_ai</code> وتيك توك <code>@beta3.el.ai</code> — <span dir="rtl">«AI تحت خط الفقر»</span></span>
+- 🎙️ <span dir="rtl"><b>صانع قناة <span dir="rtl">«بتاع الـ AI»</span></b> — تعليم AI وداتا ببلاش بالعربي: يوتيوب وفيسبوك وإنستجرام <code>@beta3_el_ai</code> وتيك توك <code>@beta3.el.ai</code> — <span dir="rtl">«AI تحت خط الفقر»</span></span>
 - 💬 <span dir="rtl"><b>اسألني عن:</b> SQL وPower BI / DAX وأتمتة Python وLLM APIs وصوت ونصوص بالعربي</span>
 
 ## 🚀 <span dir="rtl">مشاريع مميزة</span>
 
 | <span dir="rtl">المشروع</span> | <span dir="rtl">بيعمل إيه</span> | <span dir="rtl">التقنيات</span> | <span dir="rtl">الحالة</span> |
 |---|---|---|---|
-| <span dir="rtl">🎙️ <b>المساعد الصوتي المصري</b></span> | <span dir="rtl">تتحكم في الكمبيوتر بصوتك بالعامية المصرية — محلي وخاص، وبيأكد قبل أي خطوة خطيرة</span> |  Python · faster-whisper · Playwright · MCP  | <span dir="rtl">🔒 خاص، قيد التطوير</span> |
+| <span dir="rtl">🎙️ <b>المساعد الصوتي العربي</b></span> | <span dir="rtl">تتحكم في الكمبيوتر بصوتك بالعربي — محلي وخاص، وبيأكد قبل أي خطوة خطيرة</span> |  Python · faster-whisper · Playwright · MCP  | <span dir="rtl">🔒 خاص، قيد التطوير</span> |
 | <span dir="rtl">📞 <b>تحسين دايلر Vicidial</b></span> | <span dir="rtl">إعادة بناء منطق الدايلر والتقارير لعملية مبيعات — <b>زيادة مبيعات 42%</b></span> |  Vicidial · SQL · Python  | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
 | <span dir="rtl">📊 <b>داشبورد تشغيل حي</b></span> | <span dir="rtl">رؤية تشغيل لحظية لفرق الكول سنتر بدل التقارير اليدوية اليومية</span> |  Power BI · DAX · SQL  | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
 | <span dir="rtl">🎯 <b>محرك ليدز B2B</b></span> | <span dir="rtl">جمع وتنقية ليدز طلّع <b>حوالي 150 ليد مؤهل لـ4 عملاء BPO</b></span> | <span dir="rtl">Python · scraping · تنقية بيانات</span> | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
