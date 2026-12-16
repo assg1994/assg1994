@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/assg1994"><img src="https://img.shields.io/badge/LinkedIn-assg1994-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://assg1994.github.io/"><img src="https://img.shields.io/badge/Portfolio-assg1994.github.io-F5C451?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio"></a>
   <a href="mailto:ahsamy1994@gmail.com"><img src="https://img.shields.io/badge/Email-ahsamy1994%40gmail.com-F5C451?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
   <img src="https://img.shields.io/badge/Cairo-Egypt-12233D?style=for-the-badge" alt="Cairo, Egypt">
   <img src="https://komarev.com/ghpvc/?username=assg1994&style=for-the-badge&color=F5C451" alt="Profile views">
@@ -96,5 +97,5 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 <p align="center">
   <b>Ahmed El-Baroodi</b> · Data &amp; AI Automation Analyst · Cairo, Egypt<br>
-  <a href="https://www.linkedin.com/in/assg1994">LinkedIn</a> · <a href="mailto:ahsamy1994@gmail.com">ahsamy1994@gmail.com</a>
+  <a href="https://assg1994.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/assg1994">LinkedIn</a> · <a href="mailto:ahsamy1994@gmail.com">ahsamy1994@gmail.com</a>
 </p>
