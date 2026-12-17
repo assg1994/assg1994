@@ -51,7 +51,7 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 | Project | What it does | Stack | Status |
 |---|---|---|---|
-| 🎙️ **Arabic Voice Assistant** | Control your computer by voice in Arabic — local, private, confirm-before-action, with a safety model for risky actions | Python · faster-whisper · Playwright · MCP | 🔒 Private, in development |
+| 🎙️ [**Egyptian Voice Assistant**](https://github.com/assg1994/Egyptian-Voice-Assistant) | Control your computer by voice in Arabic — local, private, confirm-before-action, with a safety model for risky actions | Python · faster-whisper · Playwright · MCP | 🌐 Public, in development |
 | 📞 **Vicidial Dialer Optimisation** | Rebuilt dialer logic and reporting for a sales operation — **42% sales rise** | Vicidial · SQL · Python | ✅ Delivered (freelance) |
 | 📊 **Live Operations Dashboard** | Real-time operations view for call-center teams, replacing manual daily reporting | Power BI · DAX · SQL | ✅ Delivered (freelance) |
 | 🎯 **B2B Lead Engine** | Scraping + qualification pipeline producing **~150 qualified leads for 4 BPO clients** | Python · scraping · data cleaning | ✅ Delivered (freelance) |
@@ -86,7 +86,7 @@ I build data pipelines, dashboards, and AI automations that save real hours — 
 
 | <span dir="rtl">المشروع</span> | <span dir="rtl">بيعمل إيه</span> | <span dir="rtl">التقنيات</span> | <span dir="rtl">الحالة</span> |
 |---|---|---|---|
-| <span dir="rtl">🎙️ <b>المساعد الصوتي العربي</b></span> | <span dir="rtl">تتحكم في الكمبيوتر بصوتك بالعربي — محلي وخاص، وبيأكد قبل أي خطوة خطيرة</span> |  Python · faster-whisper · Playwright · MCP  | <span dir="rtl">🔒 خاص، قيد التطوير</span> |
+| <span dir="rtl">🎙️ <b><a href="https://github.com/assg1994/Egyptian-Voice-Assistant">المساعد الصوتي العربي</a></b></span> | <span dir="rtl">تتحكم في الكمبيوتر بصوتك بالعربي — محلي وخاص، وبيأكد قبل أي خطوة خطيرة</span> |  Python · faster-whisper · Playwright · MCP  | <span dir="rtl">🌐 عام، قيد التطوير</span> |
 | <span dir="rtl">📞 <b>تحسين دايلر Vicidial</b></span> | <span dir="rtl">إعادة بناء منطق الدايلر والتقارير لعملية مبيعات — <b>زيادة مبيعات 42%</b></span> |  Vicidial · SQL · Python  | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
 | <span dir="rtl">📊 <b>داشبورد تشغيل حي</b></span> | <span dir="rtl">رؤية تشغيل لحظية لفرق الكول سنتر بدل التقارير اليدوية اليومية</span> |  Power BI · DAX · SQL  | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
 | <span dir="rtl">🎯 <b>محرك ليدز B2B</b></span> | <span dir="rtl">جمع وتنقية ليدز طلّع <b>حوالي 150 ليد مؤهل لـ4 عملاء BPO</b></span> | <span dir="rtl">Python · scraping · تنقية بيانات</span> | <span dir="rtl">✅ اتسلّم (فريلانس)</span> |
